@@ -53,8 +53,8 @@
             <div>
                 <h3 class="text-white font-bold text-base mb-2">Контакты</h3>
                 <p class="text-slate-400">Республика Ингушетия, Назрановский район, с.п. Экажево</p>
-                <p class="text-slate-400 mt-1">Тел.: +7 (8732) 00-00-00</p>
-                <p class="text-slate-400">Email: info@sshor-ekazhevo.ru</p>
+                <p class="text-slate-400 mt-1">Тел.: +7 (928) 746-46-99</p>
+                <p class="text-slate-400">Email: </p>
             </div>
         </div>
         <div class="border-t border-slate-800 text-center py-4 text-xs text-slate-500">
